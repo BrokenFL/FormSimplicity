@@ -1,0 +1,21 @@
+{
+  "name": "openup-form-simplicity",
+  "version": "1.0.0",
+  "description": "Web automation tool for login and form filling",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "install-browser": "npx playwright install chromium",
+    "transaction": "node run-transaction.js",
+    "test-scraper": "node palm-beach-scraper.js"
+  },
+  "keywords": ["automation", "forms", "playwright", "web-scraping"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@playwright/test": "^1.40.0",
+    "dotenv": "^16.3.1",
+    "node-fetch": "^3.3.2"
+  }
+}

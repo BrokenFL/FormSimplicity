@@ -1,0 +1,9 @@
+node_modules/
+.env
+.env.florida
+config.js
+*.png
+*.jpg
+*.jpeg
+.DS_Store
+package-lock.json
